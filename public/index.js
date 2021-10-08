@@ -35,8 +35,15 @@ window.addEventListener("scroll", () => {
     }
 })
 
-const sendBtn = document.getElementById("sendBtn")
-const response = document.getElementById("response")
-sendBtn.addEventListener("click", () => {
-  response.style.display="flex"
-})
+
+
+function sendingEmail(){
+    const sendBtn = document.getElementById("sendBtn")
+    const response = document.getElementById("response")
+    const fullnName = document.getElementById("fullname").value
+    if(fullnName.value == true){
+        sendBtn.addEventListener("click", () => {
+            response.style.display="flex"
+        })
+    }
+}
