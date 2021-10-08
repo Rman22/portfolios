@@ -32868,6 +32868,30 @@ body{
   transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
 }
 
+.skillLayout{
+  height: 6rem;
+  width: 6rem;
+  padding: 0.75rem;
+  --tw-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+@media (min-width: 1024px){
+  .skillLayout{
+    height: 9rem;
+    width: 9rem;
+  }
+}
+
+.skillText{
+  display: flex;
+  justify-content: center;
+  padding-top: 1.25rem;
+  font-weight: 600;
+  --tw-text-opacity: 1;
+  color: rgba(107, 114, 128, var(--tw-text-opacity));
+}
+
 @media (min-width: 640px){
   .sm\:container{
     width: 100%;

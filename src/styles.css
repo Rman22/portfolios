@@ -36,3 +36,10 @@ body{
   .menuTransition {
     @apply transition duration-300 ease-out  transform hover:-translate-y-1 hover:scale-125;
   }
+
+  .skillLayout{
+    @apply lg:w-36 lg:h-36 h-24 w-24 shadow-md p-3;
+  }
+  .skillText{
+    @apply flex justify-center  pt-5 font-semibold text-gray-500;
+  }
