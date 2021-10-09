@@ -38,14 +38,15 @@ body{
   }
 
   .skillLayout{
-    @apply lg:w-36 lg:h-36 h-24 w-24 shadow-md m-2 p-3;
+    @apply  grid gap-5   lg:w-36 lg:h-36 h-24 w-24 shadow-md ;
   }
   .skillText{
-    @apply flex justify-center  pt-5 font-semibold text-gray-500;
+    @apply   flex justify-center  font-semibold text-gray-500;
   }
   .projectLayout{
     @apply w-72 sm:w-80  bg-white shadow-md lg:shadow-2xl rounded-t-md h-full border;
   }
   .projectBtn{
     @apply  mx-2 text-sm rounded-full py-2.5 px-5 sm:px-10 font-semibold bg-gradient-to-tr from-gray-800 to-gray-300  hover:text-black text-white  ;
+
   }
