@@ -1,6 +1,6 @@
 let typed = new Typed('#typed', {
     stringsElement: '#typed-strings',
-    startDelay:3000,
+    startDelay:1000,
     typeSpeed: 100,
     delay:5000,
     backSpeed:80,
@@ -11,14 +11,33 @@ let typed = new Typed('#typed', {
 
   
 
-  function openMenu(){
+function openMenu(){
     document.getElementById("rightMenu").style.width = "100%";
-
 }
 function closeMenu(){
     document.getElementById("rightMenu").style.width = "0";
+}
+function home(){
+    document.getElementById("rightMenu").style.width = "0";
 
 }
+function about(){
+    document.getElementById("rightMenu").style.width = "0";
+
+}
+function skill(){
+    document.getElementById("rightMenu").style.width = "0";
+
+}
+function project(){
+    document.getElementById("rightMenu").style.width = "0";
+
+}
+function contact(){
+    document.getElementById("rightMenu").style.width = "0";
+
+}
+
 
 
 const backToTop = document.getElementById("scrollUp");
