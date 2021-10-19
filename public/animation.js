@@ -1,7 +1,7 @@
 window.sr = ScrollReveal();
 
 
-sr.reveal('.lovecalculator',{
+sr.reveal('.loveCalculator',{
     duration: 700,
     reset: true,
     delay: 100,
