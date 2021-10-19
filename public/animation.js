@@ -1,6 +1,16 @@
 window.sr = ScrollReveal();
 
 
+sr.reveal('.lovecalculator',{
+    duration: 700,
+    reset: true,
+    delay: 100,
+    origin: 'right',
+    easing: 'ease-out',
+    distance: '250px',
+    opacity: 0
+
+}); 
 
 sr.reveal('.project1',{
     duration: 700,
@@ -26,7 +36,7 @@ sr.reveal('.project3',{
     duration: 700,
     reset: true,
     delay: 500,
-    origin: 'right',
+    origin: 'left',
     easing: 'ease-out',
     distance: '250px',
     opacity: 0
@@ -38,7 +48,7 @@ sr.reveal('.project4',{
     delay: 500,
     origin: 'left',
     easing: 'ease-out',
-    distance: '350px',
+    distance: '250px',
     opacity: 0
 
 }); 
