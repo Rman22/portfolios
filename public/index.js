@@ -1,7 +1,7 @@
 let typed = new Typed('#typed', {
     stringsElement: '#typed-strings',
     startDelay:1000,
-    typeSpeed: 100,
+    typeSpeed: 50,
     delay:5000,
     backSpeed:80,
     loop:true,
