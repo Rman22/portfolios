@@ -92,11 +92,35 @@
 
     <section class="section case-section" id="work">
       <div class="container">
-        <div class="section-heading centered reveal"><span class="section-index">04 — TROUBLESHOOTING SNAPSHOTS</span><h2>Turning issues into <span>clear next steps.</span></h2><p>Examples of troubleshooting scenarios and support documentation approaches. Details are generalized to protect user and company information.</p></div>
+        <div class="section-heading centered reveal"><span class="section-index">04 — SAMPLE CASE STUDIES</span><h2>Practical troubleshooting, <span>step by step.</span></h2><p>Fictional training scenarios created to demonstrate my troubleshooting approach. These are not presented as actual customer incidents or verified workplace outcomes.</p></div>
         <div class="case-grid">
-          <article class="case-card reveal"><div class="case-top"><span>WINDOWS · PERMISSIONS</span><span>CASE 01</span></div><h3>Desktop shortcut and access issue</h3><p class="case-problem"><strong>Challenge</strong> A user could not create shortcuts, and Desktop behavior changed after permission adjustments.</p><p><strong>Approach</strong> Review the actual Desktop path, identify the signed-in account, inspect folder permissions, and verify access before applying changes.</p><div class="case-outcome"><span>KEY TAKEAWAY</span><p>Validate ownership and permissions carefully before resetting folder access.</p></div></article>
-          <article class="case-card reveal"><div class="case-top"><span>ONEDRIVE · ACCESS</span><span>CASE 02</span></div><h3>Known-folder write access failure</h3><p class="case-problem"><strong>Challenge</strong> Desktop, Documents, and Pictures returned access-denied errors during a write test.</p><p><strong>Approach</strong> Confirm the affected paths, reproduce the write failure, collect account and permission details, and document the findings for resolution.</p><div class="case-outcome"><span>KEY TAKEAWAY</span><p>Use repeatable checks to distinguish sync symptoms from local folder permission issues.</p></div></article>
-          <article class="case-card reveal"><div class="case-top"><span>ENDPOINT · APPLICATION</span><span>CASE 03</span></div><h3>Windows application troubleshooting</h3><p class="case-problem"><strong>Challenge</strong> An application installation or launch issue affected normal user workflows.</p><p><strong>Approach</strong> Check installation status, relevant error messages, system health indicators, and logs; test after corrective steps and record the result.</p><div class="case-outcome"><span>KEY TAKEAWAY</span><p>Capture evidence before making system-level changes, then verify the user-facing result.</p></div></article>
+          <article class="case-card reveal">
+            <div class="case-top"><span>MICROSOFT 365 · AUTHENTICATION</span><span>CASE 01</span></div>
+            <h3>Outlook sign-in and authentication loop</h3>
+            <p class="case-problem"><strong>Reported issue</strong> A user is repeatedly prompted to sign in to Outlook and cannot reliably access their mailbox.</p>
+            <p><strong>Investigation</strong> Confirm whether the issue affects Outlook only or other Microsoft 365 services too. Check internet access, service health, account status, and the exact sign-in error. Compare webmail access with the desktop client to narrow down whether the issue is account-wide or client-specific.</p>
+            <p><strong>Sample troubleshooting</strong> Verify credentials and account status through approved support procedures, review the reported authentication error, and check for an outdated or stuck client sign-in session. Avoid requesting or handling the user's password.</p>
+            <div class="case-outcome"><span>VALIDATION</span><p>Have the user sign in again and confirm that Outlook opens, mail synchronizes, and the repeated prompt no longer appears.</p></div>
+            <div class="tag-list"><span>Microsoft 365</span><span>Outlook</span><span>Authentication</span><span>Service Desk</span></div>
+          </article>
+          <article class="case-card reveal">
+            <div class="case-top"><span>WINDOWS 11 · ENDPOINT PERFORMANCE</span><span>CASE 02</span></div>
+            <h3>Slow startup and unresponsive applications</h3>
+            <p class="case-problem"><strong>Reported issue</strong> A workstation takes longer than usual to start, and applications become slow or temporarily unresponsive.</p>
+            <p><strong>Investigation</strong> Establish when the slowdown started and whether it affects one application or the whole device. Use Task Manager to review CPU, memory, and disk utilization, identify unusually resource-intensive processes, and inspect startup applications.</p>
+            <p><strong>Sample troubleshooting</strong> Check available disk space, pending updates, and relevant system warnings. Where permitted, disable unnecessary startup applications and close or update the process identified as contributing to the slowdown. Escalate suspected hardware or disk-health problems rather than making unsupported changes.</p>
+            <div class="case-outcome"><span>VALIDATION</span><p>Restart the workstation and retest the affected applications. Compare resource usage and user experience with the initial observations.</p></div>
+            <div class="tag-list"><span>Windows 11</span><span>Task Manager</span><span>Endpoint Support</span><span>Performance</span></div>
+          </article>
+          <article class="case-card reveal">
+            <div class="case-top"><span>NETWORKING · REMOTE ACCESS</span><span>CASE 03</span></div>
+            <h3>Corporate VPN connection failure</h3>
+            <p class="case-problem"><strong>Reported issue</strong> A remote employee cannot establish a VPN connection and cannot reach internal company resources.</p>
+            <p><strong>Investigation</strong> Confirm that ordinary internet access works, capture the VPN error, and determine whether the issue affects one user or multiple users. Verify the approved VPN profile and check DNS resolution and reachability to the VPN endpoint.</p>
+            <p><strong>Sample troubleshooting</strong> Recheck the configured VPN gateway and connection profile against the approved settings. Review authentication or client errors and test again after any authorized correction. If multiple users are affected or the endpoint is unreachable, document the evidence and escalate to the network team.</p>
+            <div class="case-outcome"><span>VALIDATION</span><p>Confirm that the VPN connects successfully and that the user can access the required internal resource. Record any remaining limitations in the ticket.</p></div>
+            <div class="tag-list"><span>VPN</span><span>TCP/IP</span><span>DNS</span><span>Remote Support</span></div>
+          </article>
         </div>
       </div>
     </section>
